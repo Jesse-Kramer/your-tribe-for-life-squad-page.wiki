@@ -7,8 +7,6 @@
 * Ask each other if everything is working out, if not we help each other.
 
 
-***
-
  
 * Comments
 * Custom properties
