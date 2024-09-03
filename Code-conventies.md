@@ -28,3 +28,31 @@
 - **Schone Code:** Zorg ervoor dat de code schoon en overzichtelijk is.
 - **Duidelijke Namen:** Geef klassen en ID's duidelijke en beschrijvende namen.
 - **Samenwerken:** Vraag elkaar om hulp als iets niet werkt; we helpen elkaar.
+
+# Branches, commits en pull-requests
+
+## Branches
+Bij het maken van grotere feature maken we gebruik van een branche. Een branche is een aftak van de main branche. Op die manier heb je geen problemen met het committen en pushen van je werk.
+
+## Pull-requests
+Om je feature te pushen maak je een pull-request. Hierdoor kan je gemakkelijk je werk met de main branche mergen. 
+In je pull-request staat het volgende:
+- Titel
+- Korte beschrijving van je feature
+- Belangrijke dingen om te weten
+
+Hierna zal je pull-request worden bekeken door minimaal 1 persoon.
+
+## Commits
+`Initialen - [Label] [Korte Beschrijving]`
+
+Labels:
+- Added
+- Changed
+- Removed
+- Undo
+- Redo
+- Clean-up
+
+Voorbeeld
+`JK - Added HTML skeleton`
