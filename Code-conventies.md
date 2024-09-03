@@ -14,7 +14,4 @@
 * Custom properties
 * Clean code
 * Gebruiksvriendelijk (accessibility)
-* Performance (PE)
-* Semantisch code
-* Responsive ( mobile first)
 * Klassen en ID's duidelijke namen geven.
