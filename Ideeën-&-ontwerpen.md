@@ -1,5 +1,8 @@
 `Jesse` & `Patrick`
-N/A
+
+<img width="300" alt="Ideeën" src="https://github.com/user-attachments/assets/0e419713-d2e0-4f41-9d1a-7454153b8649">
+<img width="300" alt="Ideeën" src="https://github.com/user-attachments/assets/3a25b314-a45e-422a-886b-5ce91c800ca2">
+
 
 `Jelte`
 
