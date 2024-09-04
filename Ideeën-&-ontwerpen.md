@@ -13,6 +13,6 @@
 
 
 
-<img width="300" alt="Ideeën" src="https://github.com/user-attachments/assets/bf40f83e-cbd1-4e51-9dd6-2d2defc90b7b">
+<img width="350" alt="Ideeën" src="https://github.com/user-attachments/assets/bf40f83e-cbd1-4e51-9dd6-2d2defc90b7b">
 
-<img width="300" alt="ontwerp" src="https://github.com/user-attachments/assets/88cefe0d-d21d-4742-9d07-143b243d7d0c">
+<img width="350" alt="ontwerp" src="https://github.com/user-attachments/assets/88cefe0d-d21d-4742-9d07-143b243d7d0c">
