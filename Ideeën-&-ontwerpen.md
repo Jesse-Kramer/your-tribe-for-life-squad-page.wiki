@@ -1,4 +1,4 @@
-`Jesse`
+`Jesse` & `Patrick`
 
 `Jelte`
 
@@ -11,7 +11,3 @@
 
 
 <img width="600" alt="ontwerp" src="https://github.com/user-attachments/assets/88cefe0d-d21d-4742-9d07-143b243d7d0c">
-
-
-
-`Patrick`
