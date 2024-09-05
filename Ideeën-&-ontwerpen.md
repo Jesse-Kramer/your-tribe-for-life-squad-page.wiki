@@ -6,6 +6,12 @@
 
 `Jelte`
 
+<img width="300" alt="Ideeën" src="https://github.com/user-attachments/assets/626e4c61-0385-4cdc-81fd-c4d404ca96d5">
+
+<img width="300" alt="Ideeën" src="https://assets.awwwards.com/awards/media/cache/thumb_880_660/element/2024/04/66138c61ab13d589187941.jpg">
+
+
+
 `Mohammed`
 
 <img width="300" alt="Ideeën" src="https://github.com/user-attachments/assets/54b62181-1fb7-414c-bc8d-95f6a1b5a15c">
