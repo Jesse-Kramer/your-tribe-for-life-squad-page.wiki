@@ -34,3 +34,9 @@
 
 [Ideeën codepen](https://codepen.io/HyeyoonRho/pen/pVxbNJ)
 
+
+
+## Besluit
+We combineren het ontwerp van Jelte, Mohammed en Patrick & Jesse.
+
+Als hou vast gebruiken we die van Jelte, we voegen het idee van dat de personen "uit" het scherm vakje komt toe aan die van Jelte. Het design van de knoppen van Mohammed. 
