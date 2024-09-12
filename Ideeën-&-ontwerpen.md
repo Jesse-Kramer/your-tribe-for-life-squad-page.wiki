@@ -40,3 +40,15 @@
 We combineren het ontwerp van Jelte, Mohammed en Patrick & Jesse.
 
 Als hou vast gebruiken we die van Jelte, we voegen het idee van dat de personen "uit" het scherm vakje komt toe aan die van Jelte. Het design van de knoppen van Mohammed. 
+
+## 11 september Officiel ontwerp 
+
+Na ons besluit hoe onze squadpage eruit komt te zien hebben we ook allemaal verschillende designs gemaakt voor de personen pagina. Net als de vorige keer maakt iedereen er voor zich zelf 1 en besluiten we daarna welken het mooist en het best is.
+
+**patricks design [person page]**
+
+Uiteindelijk is het Patrick"s ontwerp geworden. Dit is hoe onze personen pagina per persoon eruit komt te zien
+
+<img width="500" alt="Ideeën" src="https://github.com/user-attachments/assets/07dd299d-2877-4395-b9cf-23473a46f04d">
+
+[patrick's figma ontwerp](https://www.figma.com/design/SJV9r8qi2rzOIvGarrYZAv/profile-page-design?node-id=0-1&node-type=canvas&t=v2LVCEogabpfZNK8-0)
