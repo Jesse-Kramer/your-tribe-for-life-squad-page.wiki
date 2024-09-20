@@ -11,7 +11,6 @@
 
 Per DLC een label toevoegen aan projectboard.
 
---------
 
 3.1.2 Combineert onderbouwd principes, standaarden en best-practices op het gebied van frontend design en development om een oplossing voor een opdrachtgever te realiseren.
 
@@ -27,6 +26,9 @@ Per DLC een label toevoegen aan projectboard.
 * [Browser Test](https://github.com/Jesse-Kramer/your-tribe-for-life-squad-page/issues/22)
 * Perceived performance
 * Accessibility
+
+--------
+
 
 3.2.1 Organiseert samenwerking en signaleert verbeterpunten op gebied van efficiëntie en effectiviteit.
 
