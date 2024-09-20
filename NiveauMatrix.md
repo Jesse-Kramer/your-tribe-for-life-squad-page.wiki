@@ -48,6 +48,8 @@
 
 **3.2.3 Kan omgaan met diversiteit binnen teams en handelt respectvol naar anderen.**
 * Pokerplanning
+* Teamcanvas
+* Feedback geven/krijgen en verwerken in issues
 
 -----
 
@@ -75,3 +77,7 @@
 **3.4.1 Analyseert een vraag, signaleert knelpunten en kiest onderbouwd een oplossingsrichting.**
 * [Issues](https://github.com/Jesse-Kramer/your-tribe-for-life-squad-page/issues)
 * Pokerplanning
+
+**3.4.2 Schetst om gedachten en processen te verkennen, abstracte begrippen over te brengen en de oplossingsrichting inzichtelijk te maken.**
+
+* 
