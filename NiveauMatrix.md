@@ -69,7 +69,9 @@
 * Standups
 * [ReadMe](https://github.com/Jesse-Kramer/your-tribe-for-life-squad-page/blob/main/README.md)
 * Kampvuursessie
+* Comments
 
 ## 4. Probleemoplossend vermogen
 **3.4.1 Analyseert een vraag, signaleert knelpunten en kiest onderbouwd een oplossingsrichting.**
 * [Issues](https://github.com/Jesse-Kramer/your-tribe-for-life-squad-page/issues)
+* Pokerplanning
