@@ -48,5 +48,13 @@ Per DLC een label toevoegen aan projectboard.
 * Teams
 
 3.2.3 Kan omgaan met diversiteit binnen teams en handelt respectvol naar anderen.
-
 * Pokerplanning
+
+-----
+
+
+## 3. Communiceren
+
+3.3.1 Luistert, vat samen, verifieert en vraagt door tot een boodschap helder is.
+
+* Pullrequests
