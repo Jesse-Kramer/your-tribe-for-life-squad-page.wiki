@@ -50,4 +50,3 @@ Per DLC een label toevoegen aan projectboard.
 3.2.3 Kan omgaan met diversiteit binnen teams en handelt respectvol naar anderen.
 
 * Pokerplanning
-* 
