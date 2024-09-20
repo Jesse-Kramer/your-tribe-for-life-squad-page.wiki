@@ -1,4 +1,5 @@
-## 
+## 1. Methodisch handelen
+
 3.1.1 Richt in overleg projecten in volgens de development-lifecycle.
 
 * [Projectboard](https://github.com/users/Jesse-Kramer/projects/10)
@@ -28,6 +29,8 @@ Per DLC een label toevoegen aan projectboard.
 * Accessibility
 
 --------
+
+## 2. Samenwerken
 
 
 3.2.1 Organiseert samenwerking en signaleert verbeterpunten op gebied van efficiëntie en effectiviteit.
